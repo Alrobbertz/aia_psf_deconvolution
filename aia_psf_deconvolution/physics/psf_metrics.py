@@ -39,6 +39,22 @@ def psf_center(psf: np.ndarray) -> tuple[int, int]:
 
 
 def distance_grid(shape: tuple[int, int], center: tuple[int, int]) -> np.ndarray:
+    """
+    Compute the Euclidean distance from the center pixel to each pixel center.
+
+    Parameters
+    ----------
+    shape : tuple[int, int]
+        Shape of the output array.
+    center : tuple[int, int]
+        Coordinates of the center pixel in the output array.
+
+    Returns
+    -------
+    np.ndarray
+        2D array of the same shape as the input, where each element contains the
+        Euclidean distance from the center pixel to that pixel's center.
+    """
     rows = np.arange(shape[0], dtype=np.float64) - center[0]
     cols = np.arange(shape[1], dtype=np.float64) - center[1]
     return np.hypot(rows[:, None], cols[None, :])

@@ -27,6 +27,7 @@ dependencies = [
     "astropy",
     "sunpy",
     "aiapy",
+    "numba",
 ]
 
 [project.optional-dependencies]

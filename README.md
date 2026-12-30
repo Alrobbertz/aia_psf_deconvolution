@@ -41,3 +41,10 @@ docker compose run --rm experiment all --smoke
   Grigis (aiapy) vs. Hofmeister PSF radial profile, fraction of light beyond r,
   and scene-dependent out-of-frame share, via the `psf-weighting` subcommand
 
+## Attribution
+
+The PSF rebuild modules (`physics/hofmeister_diffraction.py` and
+`physics/hofmeister_psf_model.py`) are based in part on code by Stefan
+Hofmeister. If you use them in scientific publications, please cite
+Hofmeister et al. (2025), ApJS 278, 8, doi:10.3847/1538-4365/adbaed.
+
